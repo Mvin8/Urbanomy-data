@@ -1,18 +1,9 @@
 # Simple python boilerplate
 
-Just clone it for an easy start and then:
+Набор данных для библиотеки Urbanomy: содержит региональные выборки (Ленинградская область, Санкт-Петербург) для подготовки и анализа в ноутбуках.
 
-1. Make virtual environment:
 
-   ```
-   $ python3 -m venv .venv
-2. Activate it:
-   ```
-   $ source .venv/bin/activate
-3. Install your dependencies:
+## Data usage
 
-   ```
-   $ pip install -r requirements.txt
-4. Choose your venv in jupyter notebook kernel.
-
-Don't forget to upgrade your ``requirements.txt`` file!
+- Используйте данные из `data/leningrad_oblast/ gatchina` только в ноутбуке `gatchina.ipynb`.
+- Используйте данные из `data/leningrad_oblast/ shlisselburg` в `2_land_data_preparation`.
